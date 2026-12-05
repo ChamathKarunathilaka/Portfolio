@@ -255,3 +255,6 @@ main:focus{outline:none}
 @keyframes portraitScan{0%{bottom:0;opacity:0}5%{opacity:1}95%{opacity:1}100%{bottom:100%;opacity:0}}
 @keyframes portraitType{from{opacity:0;transform:translateX(-5px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.portrait-stage img{clip-path:none}.portrait-code,.portrait-scan{display:none}}
+.project-demo,.project-learning{margin:24px 0 30px}
+.project-demo p,.project-learning p{font-size:13px;line-height:1.85;color:var(--brown)}
+.project-demo .demo-note{padding:14px 16px;border-left:3px solid var(--brown);background:color-mix(in srgb,var(--pale-gold) 75%,var(--glowing-gold))}
