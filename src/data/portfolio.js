@@ -11,7 +11,7 @@ export const portfolio = {
   education: 'Computer Science undergraduate',
   institution: 'SLIIT',
   portraitUrl: '/chamath-portrait.png',
-  about: 'I’m interested in what happens beyond the interface: how systems communicate, how data moves, and how software holds up when things go wrong. My projects span full-stack applications, AI-assisted developer tooling, distributed systems, and embedded IoT systems.',
+  about: "I'm a Computer Science undergraduate at SLIIT with a strong interest in software engineering, distributed systems, and artificial intelligence.\n\nI enjoy building practical solutions to complex problems, exploring how different technologies work together, and turning ideas into functional applications. My experience spans full-stack development, backend engineering, microservices, distributed systems, and AI-powered applications.\n\nThrough projects such as an AI Incident Investigator and an AI Change Impact Analyzer, I've explored ways to combine traditional software engineering with intelligent systems to solve real-world problems.\n\nI'm continuously expanding my technical knowledge, strengthening my problem-solving skills, and exploring emerging technologies. My long-term goal is to contribute to building intelligent, scalable, and impactful software systems.",
   internship: 'I’m looking for a software development internship where I can contribute to real projects, learn from experienced engineers, and grow through feedback and hands-on work.',
   cvUrl: '', // Example: '/your-name-cv.pdf'
   email: 'karunathilaka.rcd@gmail.com',
