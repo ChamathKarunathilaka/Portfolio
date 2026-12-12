@@ -272,3 +272,6 @@ main:focus{outline:none}
 .project-highlights dl{margin:0;font-size:13px;line-height:1.7}
 .project-highlights dl>div{display:grid;grid-template-columns:1fr 1.5fr;gap:16px;padding:10px 0;border-bottom:1px solid color-mix(in srgb,var(--brown) 22%,var(--pale-gold))}
 .project-highlights dt{font-weight:600}.project-highlights dd{margin:0;overflow-wrap:anywhere}
+.project-scope{margin:26px 0;padding:18px;border-left:3px solid var(--brown);background:color-mix(in srgb,var(--pale-gold) 75%,var(--glowing-gold));color:var(--brown)}
+.project-scope h3{font-size:17px;letter-spacing:-.3px;margin-top:0}
+.project-scope p{font-size:13px;line-height:1.85;margin-bottom:0}
