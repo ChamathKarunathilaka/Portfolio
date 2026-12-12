@@ -45,7 +45,7 @@ test('mobile layout stays in viewport and navigation works', async ({ page }) =>
   await page.getByRole('navigation').getByRole('link', { name: 'Projects' }).click();
   await expect(page).toHaveURL(/#projects$/);
   await page.getByRole('button', { name: 'View CloudBox project details' }).click();
-  await expect(page.getByRole('dialog')).toContainText('leader election, automatic re-election after failures, partition detection');
+  await expect(page.getByRole('dialog')).toContainText('Read and write quorum each require at least three of the five nodes');
   await page.getByRole('button', { name: 'Close project details' }).click();
   await expect(page.getByRole('dialog')).not.toBeVisible();
   await expect(page.getByRole('button', { name: 'View CloudBox project details' })).toBeFocused();

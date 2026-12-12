@@ -265,3 +265,10 @@ main:focus{outline:none}
 .contribution-list{padding-left:19px;margin:16px 0 0}
 .contribution-list li{padding-left:3px;margin-bottom:12px}
 .contribution-list li:last-child{margin-bottom:0}
+.project-features,.project-highlights{margin:26px 0;color:var(--brown)}
+.project-features h3,.project-highlights h3{font-size:17px;letter-spacing:-.3px}
+.project-features ul{list-style:disc;padding-left:20px;font-size:13px;line-height:1.85}
+.project-features li{margin-bottom:10px}
+.project-highlights dl{margin:0;font-size:13px;line-height:1.7}
+.project-highlights dl>div{display:grid;grid-template-columns:1fr 1.5fr;gap:16px;padding:10px 0;border-bottom:1px solid color-mix(in srgb,var(--brown) 22%,var(--pale-gold))}
+.project-highlights dt{font-weight:600}.project-highlights dd{margin:0;overflow-wrap:anywhere}
