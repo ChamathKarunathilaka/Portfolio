@@ -6,7 +6,7 @@ export const portfolio = {
   initials: 'Chamath Karunathilaka',
   headline: 'Thoughtful code.\nReal-world possibilities.',
   summary: 'I’m a Computer Science undergraduate at SLIIT building practical software with Java, Spring Boot, React, and Python—from microservices and distributed storage to AI-assisted tools. I’m seeking a software development internship to contribute, learn, and grow.',
-  heroCapabilities: ['Full-stack development', 'Backend engineering', 'Distributed systems', 'AI applications'],
+  heroCapabilities: ['Full-stack development', 'Microservices', 'Distributed systems', 'AI applications'],
   status: 'Open to internship opportunities',
   role: 'Aspiring software developer',
   education: 'Computer Science undergraduate',
