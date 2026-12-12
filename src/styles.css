@@ -258,3 +258,10 @@ main:focus{outline:none}
 .project-demo,.project-learning{margin:24px 0 30px}
 .project-demo p,.project-learning p{font-size:13px;line-height:1.85;color:var(--brown)}
 .project-demo .demo-note{padding:14px 16px;border-left:3px solid var(--brown);background:color-mix(in srgb,var(--pale-gold) 75%,var(--glowing-gold))}
+.modal-text>.project-subtitle{font-size:16px;font-weight:600;margin-bottom:8px;color:var(--brown)}
+.project-objective{margin:24px 0}
+.project-objective h3{font-size:17px;letter-spacing:-.3px}
+.project-objective p,.contribution>p:not(.eyebrow),.contribution-list{font-size:13px;line-height:1.85;color:var(--brown)}
+.contribution-list{padding-left:19px;margin:16px 0 0}
+.contribution-list li{padding-left:3px;margin-bottom:12px}
+.contribution-list li:last-child{margin-bottom:0}
