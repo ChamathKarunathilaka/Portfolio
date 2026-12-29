@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" fill="none">
+  <defs>
+    <linearGradient id="aurora" x1="0" y1="150" x2="1550" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#80dbc0" stop-opacity=".12"/>
+      <stop offset=".24" stop-color="#65d7ad" stop-opacity=".58"/>
+      <stop offset=".50" stop-color="#84d8e9" stop-opacity=".44"/>
+      <stop offset=".76" stop-color="#b8a2e9" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#b6e5d9" stop-opacity=".10"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1600" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#57cfa4" stop-opacity=".2"/>
+      <stop offset=".45" stop-color="#63c6bc" stop-opacity=".7"/>
+      <stop offset=".8" stop-color="#b49ddd" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#c9b6e8" stop-opacity=".1"/>
+    </linearGradient>
+    <filter id="haze" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="36"/></filter>
+    <filter id="soft" x="-15%" y="-30%" width="130%" height="160%"><feGaussianBlur stdDeviation="9"/></filter>
+  </defs>
+  <g>
+    <path d="M-180 360C100 480 205 10 510 95S840 390 1090 190S1430 95 1780 215" stroke="url(#aurora)" stroke-width="135" filter="url(#haze)"/>
+    <path d="M-180 405C100 525 205 55 510 140S840 435 1090 235S1430 140 1780 260" stroke="url(#aurora)" stroke-width="38" filter="url(#soft)"/>
+    <path d="M-180 421C100 541 205 71 510 156S840 451 1090 251S1430 156 1780 276" stroke="url(#edge)" stroke-width="3" opacity=".6"/>
+    <path d="M-180 434C100 554 205 84 510 169S840 464 1090 264S1430 169 1780 289" stroke="url(#edge)" stroke-width="1.5" opacity=".35"/>
+  </g>
+  <g opacity=".75">
+    <path d="M-220 930C160 550 400 1020 735 850S1115 465 1430 655S1670 985 1850 755" stroke="url(#aurora)" stroke-width="140" filter="url(#haze)"/>
+    <path d="M-220 958C160 578 400 1048 735 878S1115 493 1430 683S1670 1013 1850 783" stroke="url(#aurora)" stroke-width="36" filter="url(#soft)"/>
+    <path d="M-220 974C160 594 400 1064 735 894S1115 509 1430 699S1670 1029 1850 799" stroke="url(#edge)" stroke-width="2.5" opacity=".6"/>
+  </g>
+</svg>

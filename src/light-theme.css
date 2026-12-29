@@ -9,7 +9,7 @@
   --light-green: #17674e;
   --light-mint: #e7f4ed;
   --light-gold: #94601c;
-  --light-aurora: radial-gradient(ellipse at 5% 18%, #c9efdf66 0%, transparent 48%), radial-gradient(ellipse at 95% 30%, #e4dafa55 0%, transparent 46%), radial-gradient(ellipse at 30% 100%, #cee9f455 0%, transparent 48%);
+  --light-aurora: url('/aurora-light.svg') center / cover no-repeat;
   --brown: #493e31;
   --pale-gold: #fff7e8;
   --glowing-gold: #f5cf78;
