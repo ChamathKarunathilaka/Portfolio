@@ -3,6 +3,7 @@ import { createRoot } from 'react-dom/client';
 import { ArrowUpRight, ArrowDown, ArrowRight, Download, Github, Linkedin, Mail, Code2, Layers, Database, Wrench, Terminal, X, ExternalLink, Box, Leaf, Flower2, Check, Menu } from 'lucide-react';
 import { portfolio as p } from './data/portfolio';
 import './styles.css';
+import './light-theme.css';
 
 const icons = [Code2, Layers, Terminal, Database, Wrench];
 function CodePortrait({ src, name }) {
